@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Circular SOS button with a glowing red border ring -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Pressed state: inner circle goes darker, border thickens -->
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#CC1F2D" />
+            <stroke
+                android:width="5dp"
+                android:color="#FF6677" />
+        </shape>
+    </item>
+
+    <!-- Default state: bright red circle with lighter red ring -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#E8152A" />
+            <stroke
+                android:width="4dp"
+                android:color="#FF4455" />
+        </shape>
+    </item>
+
+</selector>

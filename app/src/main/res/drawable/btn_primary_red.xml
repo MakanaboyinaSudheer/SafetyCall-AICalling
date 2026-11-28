@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Red rounded rectangle — used for primary action buttons (Grant Permissions, Save & Continue) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Pressed state: slightly darker red -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#CC1F2D" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Disabled state: muted gray-red -->
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="#66FF3344" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Default state -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FF3344" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+</selector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semi-transparent red ring — used as the pulsing halo behind the call icon.
+     The actual pulse animation is applied in code (AlphaAnimation in CallActivity).
+     This drawable just provides the ring shape. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Transparent center so only the ring border is visible -->
+    <solid android:color="@android:color/transparent" />
+
+    <stroke
+        android:width="3dp"
+        android:color="#55FF3344" />
+
+</shape>
